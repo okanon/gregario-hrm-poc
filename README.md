@@ -1,6 +1,8 @@
 # Gregar.io HRM PoC
 HR gregario for your bike computer — relays heart rate from iPhone (AirHRM) to BLE cycling computers. macOS PoC.
-
+<br/>
+<br/>
+<br/>
 ## Background
 
 I measure heart rate with **AirPods Pro 3** and broadcast it over BLE with the
