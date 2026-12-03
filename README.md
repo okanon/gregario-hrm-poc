@@ -6,14 +6,14 @@ HR gregario for your bike computer — relays heart rate from iPhone (AirHRM) to
 ## Background
 
 I measure heart rate with **AirPods Pro 3** and broadcast it over BLE with the
-**AirHRM** app on my iPhone, so that my **iGPSports BSC100Max** bike computer
+**AirHRM** app on my iPhone, so that my **iGPSPORT BSC100Max** bike computer
 can display it like a regular heart rate strap.
 
 Speed and cadence sensors (SPD70 / CAD70) connect to the BSC100Max directly
 over BLE, so they never cause any trouble. Heart rate is different: the source
 is the iPhone itself.
 
-The BSC100Max is also paired with the same iPhone for the iGPSports app
+The BSC100Max is also paired with the same iPhone for the iGPSPORT app
 (activity sync, settings). When AirHRM starts broadcasting from that iPhone,
 the two connections conflict, and I was left with only two options:
 
