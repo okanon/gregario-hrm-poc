@@ -48,11 +48,9 @@ through to the BSC100Max as a standard BLE heart rate sensor.
 ### This repository
 
 Before building dedicated hardware, this PoC uses a Mac as the relay.
-The first step (`hrm-sim`) broadcasts a fixed heart rate from the Mac and
-has confirmed that:
+It contains two command-line tools:
 
-- the BSC100Max accepts a custom-built BLE heart rate sensor, and
-- it works **while the BSC100Max stays paired with the iPhone**,
-  and the iGPSports app also recognizes it as a heart rate sensor.
-
-The next step (`hrm-relay`) relays live heart rate from AirHRM.
+| Tool | Description |
+|---|---|
+| `hrm-sim` | Broadcasts a **fixed** heart rate from the Mac as a standard BLE heart rate sensor. Used to verify that the bike computer accepts a custom-built sensor. |
+| `hrm-relay` | Connects to AirHRM (or any BLE heart rate source) as a central, and relays **live** heart rate to the bike computer as a peripheral. |
