@@ -50,7 +50,8 @@ through to the BSC100Max as a standard BLE heart rate sensor.
 Before building dedicated hardware, this PoC uses a Mac as the relay.
 It contains two command-line tools:
 
-| Tool | Description |
-|---|---|
-| `hrm-sim` | Broadcasts a **fixed** heart rate from the Mac as a standard BLE heart rate sensor. Used to verify that the bike computer accepts a custom-built sensor. |
-| `hrm-relay` | Connects to AirHRM (or any BLE heart rate source) as a central, and relays **live** heart rate to the bike computer as a peripheral. |
+- **`hrm-sim`** — Broadcasts a **fixed** heart rate from the Mac as a standard
+  BLE heart rate sensor. Used to verify that the bike computer accepts a
+  custom-built sensor.
+- **`hrm-relay`** — Connects to AirHRM (or any BLE heart rate source) as a
+  central, and relays **live** heart rate to the bike computer as a peripheral.
