@@ -32,9 +32,9 @@ a second connection to each other:
 flowchart LR
     subgraph iPhone
         A["AirHRM<br/><i>peripheral</i>"]
-        S["iGPSports app<br/><i>central</i>"]
+        S["iGPSPORT app<br/><i>central</i>"]
     end
-    R["relay<br/><i>central │ peripheral</i>"]
+    R["relay<br/><i>central&nbsp;│&nbsp;peripheral</i>"]
     C["BSC100Max"]
 
     A -->|"heart rate"| R
